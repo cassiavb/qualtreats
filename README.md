@@ -29,6 +29,7 @@ It currently supports:
 - Transcription questions (‘Listen to this audio clip and type what you hear.’)
 - MUSHRA style questions (MUltiple Stimuli with Hidden Reference and Anchor)
 - MOS test questions (Mean Opinion Score, with 1:5 slider scale)
+- BWS test questions (Best Worst Scaling, with 4 choices)
 
 See a demo test showcasing each question type [here](https://edinburghinformatics.eu.qualtrics.com/jfe/form/SV_0PrKc4KQ7jDXxLn).
 
@@ -101,6 +102,7 @@ Flags:
 - `-trs_video` = video transcription
 - `-mushra` = MUSHRA
 - `-mos` = MOS
+- `-bws` = BWS
 
 Questions will be added to the output test for each flag supplied, following the order shown above.
 
@@ -117,6 +119,10 @@ To group questions into blocks (to allow block randomisation):
 `python testmaker.py -trs_video -nblocks 3`
 
 This will divide the total number of questions (i.e. the number of lines in the resource url file) into nblocks
+
+And this will create a survery with 3 BWS questions (with 4 options each):
+
+`python testmaker.py -bws`
 
 <img src="https://raw.githubusercontent.com/evelyndjwilliams/readme-gifs/main/run-testmaker.gif" width="420" height="200">
 

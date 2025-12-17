@@ -76,6 +76,26 @@
                         "ID": "BL_1MNtN4HBD9iSUXX",
                         "Type": "Block",
                         "FlowID": "FL_2"
+                    },
+                    {
+                        "Type":"EmbeddedData",
+                        "FlowID":"FL_Embedding",
+                        "EmbeddedData": [
+                            {
+                                "Description":"Clicks1",
+                                "Type":"Recipient",
+                                "Field":"Clicks1",
+                                "VariableType":"Ordinal",
+                                "DataVisibility":[]
+                            },
+                            {
+                                "Description":"Clicks2",
+                                "Type":"Recipient",
+                                "Field":"Clicks2",
+                                "VariableType":"Ordinal",
+                                "DataVisibility":[]
+                            }
+                        ]
                     }
                 ],
                 "Properties": {
@@ -529,7 +549,7 @@
             "TertiaryAttribute": null,
             "Payload": {
                 "QuestionText": "How natural is this speech recording?&nbsp;\n<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\"><source src=\"https://edinburghinformatics.eu.qualtrics.com/CP/File.php?F=F_7WFS5oExNkJPgtD\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://edinburghinformatics.eu.qualtrics.com/CP/File.php?F=F_7WFS5oExNkJPgtD&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>",
-                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\n\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\t\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n\t\n//init playback counters\n  var counters = [];\n\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\tconst questionID = this.questionId;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\t\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\t\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\t\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\t\n\t\t\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\t\n      };\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\n\n\tconst questionID = this.questionId;\n\tconst Audio1 = jQuery('#' + questionID + '_audio1');\n\t\t\t\n\tvar count1 = 0;\t\t\n\t\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\t\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
                 "DefaultChoices": false,
                 "DataExportTag": "Q11",
                 "QuestionType": "Slider",
@@ -688,6 +708,7 @@
                 "NextChoiceId": 3,
                 "NextAnswerId": 1,
                 "QuestionID": "QID1",
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\tvar that = this;\n\tthat.hideNextButton();\n\t\n\tvar audiofiles = document.getElementsByTagName('audio');\n\t//console.log(audiofiles)\n\t\n//init playback counters\n  var counters = [];\n\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\tconst questionID = this.questionId;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\t\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\t\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\t\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\t\n\t\t\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\t\n      };\n\t\t\n\t\t\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\n\t\nvar count1 = 0;\t\t\nvar count2 = 0;\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\t\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\t\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\t\t\t\t\t\t\t\t\t\t   \n});",
                 "Randomization": {
                     "Advanced": null,
                     "Type": "All",
@@ -780,6 +801,134 @@
                     "DataVisibility": {
                     "Private": false,
                     "Hidden": false
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_cHXzGiZ8vIz4UNU",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID888",
+            "SecondaryAttribute": "Timing",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "Choices": {
+                    "1": {
+                        "Display": "First Click"
+                    },
+                    "2": {
+                        "Display": "Last Click"
+                    },
+                    "3": {
+                        "Display": "Page Submit"
+                    },
+                    "4": {
+                        "Display": "Click Count"
+                    }
+                },
+                "Configuration": {
+                    "MaxSeconds": "0",
+                    "MinSeconds": "0",
+                    "QuestionDescriptionOption": "UseText"
+                },
+                "DataExportTag": "Q888",
+                "DefaultChoices": false,
+                "GradingData": [],
+                "Language": [],
+                "NextAnswerId": 1,
+                "NextChoiceId": 16,
+                "QuestionDescription": "Timing",
+                "QuestionID": "QI888",
+                "QuestionText": "Timing",
+                "QuestionType": "Timing",
+                "Selector": "PageTimer"
+            }
+        },
+        {
+            "SurveyID": "SV_38mXhInx3FRrvts",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID1",
+            "SecondaryAttribute": "Here is the question prompt",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Here is the question prompt",
+                "DefaultChoices": false,
+                "DataExportTag": "Q1",
+                "QuestionID": "QID1",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Here is the question prompt",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio controls=\"\"><source src=\"http://groups.inf.ed.ac.uk/cstr3/cvbotinh/SM/RQ4/SystemComparison/test1/wavs/1book/CB-EM-02-53.wav\" type=\"audio/wav\"></audio>",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "B",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "C",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "D",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Best",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Worst",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
                 }
             }
         }
