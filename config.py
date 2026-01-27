@@ -25,10 +25,10 @@ mc_file = "resources/mc-urls.txt"
 trs_file = "resources/trs-urls.txt"
 trs_video_file = "resources/trs_video-urls.txt"
 mos_file = "resources/mos-urls.txt"
-bws_file1 = "resources/bws-urls-1.txt"
-bws_file2 = "resources/bws-urls-2.txt"
-bws_file3 = "resources/bws-urls-3.txt"
-bws_file4 = "resources/bws-urls-4.txt"
+
+bws_file = "resources/bws-urls.txt"
+
+bws_samples_per_question = 4
 # mushra filenames should be the same across folders
 # audiofile urls should vary only by folder name
 # any number of folders can be specified

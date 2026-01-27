@@ -1,0 +1,1406 @@
+{
+    "SurveyEntry": {
+        "SurveyID": "SV_82GxylVdVIF3r7v",
+        "SurveyName": "survey_name",
+        "SurveyDescription": null,
+        "SurveyOwnerID": "UR_bat6mqoiSNjp68l",
+        "SurveyBrandID": "edinburghinformatics",
+        "DivisionID": null,
+        "SurveyLanguage": "EN",
+        "SurveyActiveResponseSet": "RS_6MeAvL2aPM8PFI1",
+        "SurveyStatus": "Inactive",
+        "SurveyStartDate": "0000-00-00 00:00:00",
+        "SurveyExpirationDate": "0000-00-00 00:00:00",
+        "SurveyCreationDate": "2020-11-18 07:31:08",
+        "CreatorID": "UR_bat6mqoiSNjp68l",
+        "LastModified": "2021-03-31 06:03:58",
+        "LastAccessed": "0000-00-00 00:00:00",
+        "LastActivated": "0000-00-00 00:00:00",
+        "Deleted": null
+    },
+    "SurveyElements": [
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "BL",
+            "PrimaryAttribute": "Survey Blocks",
+            "SecondaryAttribute": null,
+            "TertiaryAttribute": null,
+            "Payload": [
+                {
+                    "Type": "Default",
+                    "Description": "Default Question Block",
+                    "ID": "BL_1MNtN4HBD9iSUXX",
+                    "BlockElements": [
+                        {
+                            "Type": "Question",
+                            "QuestionID": "QID1"
+                        },
+                        {
+                            "Type": "Question",
+                            "QuestionID": "QID2"
+                        },
+                        {
+                            "Type": "Question",
+                            "QuestionID": "QID3"
+                        },
+                        {
+                            "Type": "Question",
+                            "QuestionID": "QID4"
+                        },
+                        {
+                            "Type": "Question",
+                            "QuestionID": "QID5"
+                        },
+                        {
+                            "Type": "Question",
+                            "QuestionID": "QID6"
+                        },
+                        {
+                            "Type": "Question",
+                            "QuestionID": "QID7"
+                        },
+                        {
+                            "Type": "Question",
+                            "QuestionID": "QID8"
+                        },
+                        {
+                            "Type": "Question",
+                            "QuestionID": "QID9"
+                        },
+                        {
+                            "Type": "Question",
+                            "QuestionID": "QID10"
+                        },
+                        {
+                            "Type": "Question",
+                            "QuestionID": "QID11"
+                        },
+                        {
+                            "Type": "Question",
+                            "QuestionID": "QID12"
+                        }
+                    ]
+                },
+                {
+                    "Type": "Trash",
+                    "Description": "Trash / Unused Questions",
+                    "ID": "BL_b9JrFiAUwvf53RH"
+                }
+            ]
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "FL",
+            "PrimaryAttribute": "Survey Flow",
+            "SecondaryAttribute": null,
+            "TertiaryAttribute": null,
+            "Payload": {
+                "Flow": [
+                    {
+                        "ID": "BL_1MNtN4HBD9iSUXX",
+                        "Type": "Block",
+                        "FlowID": "FL_2"
+                    },
+                    {
+                        "Type": "EmbeddedData",
+                        "FlowID": "FL_Embedding",
+                        "EmbeddedData": [
+                            {
+                                "Description": "Clicks1",
+                                "Type": "Recipient",
+                                "Field": "Clicks1",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "Clicks2",
+                                "Type": "Recipient",
+                                "Field": "Clicks2",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID1_count1",
+                                "Type": "Recipient",
+                                "Field": "QID1_count1",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID1_count2",
+                                "Type": "Recipient",
+                                "Field": "QID1_count2",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID1_count3",
+                                "Type": "Recipient",
+                                "Field": "QID1_count3",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID1_count4",
+                                "Type": "Recipient",
+                                "Field": "QID1_count4",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID2_count1",
+                                "Type": "Recipient",
+                                "Field": "QID2_count1",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID2_count2",
+                                "Type": "Recipient",
+                                "Field": "QID2_count2",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID2_count3",
+                                "Type": "Recipient",
+                                "Field": "QID2_count3",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID2_count4",
+                                "Type": "Recipient",
+                                "Field": "QID2_count4",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID3_count1",
+                                "Type": "Recipient",
+                                "Field": "QID3_count1",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID3_count2",
+                                "Type": "Recipient",
+                                "Field": "QID3_count2",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID3_count3",
+                                "Type": "Recipient",
+                                "Field": "QID3_count3",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID3_count4",
+                                "Type": "Recipient",
+                                "Field": "QID3_count4",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID4_count1",
+                                "Type": "Recipient",
+                                "Field": "QID4_count1",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID4_count2",
+                                "Type": "Recipient",
+                                "Field": "QID4_count2",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID4_count3",
+                                "Type": "Recipient",
+                                "Field": "QID4_count3",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            },
+                            {
+                                "Description": "QID4_count4",
+                                "Type": "Recipient",
+                                "Field": "QID4_count4",
+                                "VariableType": "Ordinal",
+                                "DataVisibility": []
+                            }
+                        ]
+                    }
+                ],
+                "Properties": {
+                    "Count": 12
+                },
+                "FlowID": "FL_1",
+                "Type": "Root"
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "PL",
+            "PrimaryAttribute": "Preview Link",
+            "SecondaryAttribute": null,
+            "TertiaryAttribute": null,
+            "Payload": {
+                "PreviewType": "Brand",
+                "PreviewID": "fc706c49-511d-458d-aefd-eaa37bbe3e95"
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SO",
+            "PrimaryAttribute": "Survey Options",
+            "SecondaryAttribute": null,
+            "TertiaryAttribute": null,
+            "Payload": {
+                "BackButton": "false",
+                "SaveAndContinue": "true",
+                "SurveyProtection": "PublicSurvey",
+                "BallotBoxStuffingPrevention": "false",
+                "NoIndex": "Yes",
+                "SecureResponseFiles": "true",
+                "SurveyExpiration": "None",
+                "SurveyTermination": "DefaultMessage",
+                "Header": "",
+                "Footer": "",
+                "ProgressBarDisplay": "None",
+                "PartialData": "+1 week",
+                "ValidationMessage": "",
+                "PreviousButton": " \u2190 ",
+                "NextButton": " \u2192 ",
+                "SurveyTitle": "Online Survey Software | Qualtrics Survey Solutions",
+                "SkinLibrary": "edinburghinformatics",
+                "SkinType": "templated",
+                "Skin": {
+                    "brandingId": null,
+                    "templateId": "*2014",
+                    "overrides": null
+                },
+                "NewScoring": 1,
+                "SurveyMetaDescription": "The most powerful, simple and trusted way to gather experience data. Start your journey to experience management and try a free account today.",
+                "SurveyName": "Combined template+MOS",
+                "QuestionsPerPage": "1"
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SCO",
+            "PrimaryAttribute": "Scoring",
+            "SecondaryAttribute": null,
+            "TertiaryAttribute": null,
+            "Payload": {
+                "ScoringCategories": [],
+                "ScoringCategoryGroups": [],
+                "ScoringSummaryCategory": null,
+                "ScoringSummaryAfterQuestions": 0,
+                "ScoringSummaryAfterSurvey": 0,
+                "DefaultScoringCategory": null,
+                "AutoScoringCategory": null
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "PROJ",
+            "PrimaryAttribute": "CORE",
+            "SecondaryAttribute": null,
+            "TertiaryAttribute": "1.1.0",
+            "Payload": {
+                "ProjectCategory": "CORE",
+                "SchemaVersion": "1.1.0"
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "STAT",
+            "PrimaryAttribute": "Survey Statistics",
+            "SecondaryAttribute": null,
+            "TertiaryAttribute": null,
+            "Payload": {
+                "MobileCompatible": true,
+                "ID": "Survey Statistics"
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID1",
+            "SecondaryAttribute": "QID1: bws",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Listen to the speech samples below and mark the most and least natural.",
+                "DefaultChoices": false,
+                "DataExportTag": "QID1",
+                "QuestionID": "QID1",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Q1:bws",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID1_audio1\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID1_audio2\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID1_audio3\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID1_audio4\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Most natural",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Least natural",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID1",
+            "SecondaryAttribute": "QID1: bws",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Listen to the speech samples below and mark the most and least natural.",
+                "DefaultChoices": false,
+                "DataExportTag": "QID1",
+                "QuestionID": "QID1",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Q1:bws",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID1_audio1\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID1_audio2\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID1_audio3\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID1_audio4\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Most natural",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Least natural",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID1",
+            "SecondaryAttribute": "QID1: bws",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Listen to the speech samples below and mark the most and least natural.",
+                "DefaultChoices": false,
+                "DataExportTag": "QID1",
+                "QuestionID": "QID1",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Q1:bws",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID1_audio1\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID1_audio2\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID1_audio3\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID1_audio4\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_481.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Most natural",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Least natural",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID2",
+            "SecondaryAttribute": "QID2: bws",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Listen to the speech samples below and mark the most and least natural.",
+                "DefaultChoices": false,
+                "DataExportTag": "QID2",
+                "QuestionID": "QID2",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Q2:bws",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID2_audio1\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID2_audio2\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID2_audio3\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID2_audio4\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Most natural",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Least natural",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID2",
+            "SecondaryAttribute": "QID2: bws",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Listen to the speech samples below and mark the most and least natural.",
+                "DefaultChoices": false,
+                "DataExportTag": "QID2",
+                "QuestionID": "QID2",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Q2:bws",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID2_audio1\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID2_audio2\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID2_audio3\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID2_audio4\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Most natural",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Least natural",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID2",
+            "SecondaryAttribute": "QID2: bws",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Listen to the speech samples below and mark the most and least natural.",
+                "DefaultChoices": false,
+                "DataExportTag": "QID2",
+                "QuestionID": "QID2",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Q2:bws",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID2_audio1\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID2_audio2\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID2_audio3\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID2_audio4\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_482.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Most natural",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Least natural",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID3",
+            "SecondaryAttribute": "QID3: bws",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Listen to the speech samples below and mark the most and least natural.",
+                "DefaultChoices": false,
+                "DataExportTag": "QID3",
+                "QuestionID": "QID3",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Q3:bws",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID3_audio1\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID3_audio2\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID3_audio3\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID3_audio4\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Most natural",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Least natural",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID3",
+            "SecondaryAttribute": "QID3: bws",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Listen to the speech samples below and mark the most and least natural.",
+                "DefaultChoices": false,
+                "DataExportTag": "QID3",
+                "QuestionID": "QID3",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Q3:bws",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID3_audio1\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID3_audio2\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID3_audio3\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID3_audio4\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Most natural",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Least natural",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID3",
+            "SecondaryAttribute": "QID3: bws",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Listen to the speech samples below and mark the most and least natural.",
+                "DefaultChoices": false,
+                "DataExportTag": "QID3",
+                "QuestionID": "QID3",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Q3:bws",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID3_audio1\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID3_audio2\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID3_audio3\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID3_audio4\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Most natural",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Least natural",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID4",
+            "SecondaryAttribute": "QID4: bws",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Listen to the speech samples below and mark the most and least natural.",
+                "DefaultChoices": false,
+                "DataExportTag": "QID4",
+                "QuestionID": "QID4",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Q4:bws",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID4_audio1\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID4_audio2\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID4_audio3\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID4_audio4\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Most natural",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Least natural",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID4",
+            "SecondaryAttribute": "QID4: bws",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Listen to the speech samples below and mark the most and least natural.",
+                "DefaultChoices": false,
+                "DataExportTag": "QID4",
+                "QuestionID": "QID4",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Q4:bws",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID4_audio1\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID4_audio2\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID4_audio3\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID4_audio4\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Most natural",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Least natural",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "SQ",
+            "PrimaryAttribute": "QID4",
+            "SecondaryAttribute": "QID4: bws",
+            "TertiaryAttribute": null,
+            "Payload": {
+                "QuestionText": "Listen to the speech samples below and mark the most and least natural.",
+                "DefaultChoices": false,
+                "DataExportTag": "QID4",
+                "QuestionID": "QID4",
+                "QuestionType": "Matrix",
+                "Selector": "MaxDiff",
+                "Configuration": {
+                    "QuestionDescriptionOption": "UseText",
+                    "TextPosition": "inline",
+                    "ChoiceColumnWidth": 25,
+                    "RepeatHeaders": "none",
+                    "WhiteSpace": "OFF",
+                    "MobileFirst": true
+                },
+                "QuestionJS": "Qualtrics.SurveyEngine.addOnload(function()\n{\n\t/*Place your JavaScript here to run when the page loads*/\n\njQuery(\"td\").css(\"border-left\",\"2px solid WhiteSmoke\");\n\nvar that = this;\nthat.hideNextButton();\n\n});\n\nQualtrics.SurveyEngine.addOnReady(function()\n{\n\t/*Place your JavaScript here to run when the page is fully displayed*/\nvar that = this;\nconst questionID = this.questionId;\n//retrieve audio files elements\nvar audiofiles = document.getElementsByTagName('audio');\n//console.log(audiofiles)\n//init playback counters\nvar counters = [];\n\nconst Audio1 = jQuery('#' + questionID + '_audio1');\nconst Audio2 = jQuery('#' + questionID + '_audio2');\nconst Audio3 = jQuery('#' + questionID + '_audio3');\nconst Audio4 = jQuery('#' + questionID + '_audio4');\n\nvar count1 = 0;\nvar count2 = 0;\nvar count3 = 0;\nvar count4 = 0;\n\n\t//init function to detect when all audio files are played at least once\n\tfunction isBigEnough(element, index, array) {\n  return element >0;\n}\n\n\tAudio1[0].addEventListener('play', (event) => {\n        count1++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count1', count1);\n    });\n\n\tAudio2[0].addEventListener('play', (event) => {\n        count2++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count2', count2);\n    });\n\n    Audio3[0].addEventListener('play', (event) => {\n        count3++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count3', count3);\n    });\n\n    Audio4[0].addEventListener('play', (event) => {\n        count4++;\n\t\tQualtrics.SurveyEngine.setEmbeddedData(questionID + '_count4', count4);\n    });\n\n//create counters for each audio file\n  for (i = 0; i < audiofiles.length; i++){\n      counters[i] = 0;\n  };\n\n\t// function to stop each audio file and reset playback to start\n\tfunction stopAudio(a) {\n      a.pause();\n      a.currentTime = 0;\n    }\n\n\t\t// function to stop all audio files\n\tfunction stopAllAudios(theCurrentAudio) {\n      var a = document.getElementsByTagName('audio');\n      for (i = 0; i < a.length; i++) {\n      //stop all audios except for the one that's being played\n\t\t  if (a[i] != theCurrentAudio) {\n\t\t\t\tstopAudio(a[i]);\n\t\t  }\n\t\t    }\n\t\t //play the audio file\n\t\ttheCurrentAudio.play();\n\t}\n\n\t//Adding event listeners for play and ended in all audio files\n\tfor (var i = 0; i < audiofiles.length; i++) {\n      audiofiles[i].addEventListener(\"play\", onPlay, false);\n\t\t\taudiofiles[i].addEventListener(\"ended\", onEnded, false);\n\t\t\t//add i as an attribute to the event\n      audiofiles[i].ct = i;\n      }\n\n  //onPlay function, stop all audios, except the one we want to play\n    function onPlay(e) {\n\t\t stopAllAudios(e.srcElement);\n      };\n\n\n\t//on Ended function, keeps track of counters to enable/show next button\n\tfunction onEnded(e) {\n  //read the counter for the [i] audio that is being played\n\tcounters[e.currentTarget.ct]++;\n\t\t  if (counters.every(isBigEnough)) {\n\t\t\t\t//console.log(audiofiles[e.currentTarget.ct]);\n\t\t\t\t\tthat.showNextButton();}\n      };\n});\n\nQualtrics.SurveyEngine.addOnUnload(function()\n{\n\t/*Place your JavaScript here to run when the page is unloaded*/\n\n});",
+                "QuestionDescription": "Q4:bws",
+                "Choices": {
+                    "1": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID4_audio1\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID4_audio2\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "3": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID4_audio3\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    },
+                    "4": {
+                        "Display": "<audio class=\"qmedia\" controls=\"true\" height=\"40\" preload=\"auto\" width=\"320\" id=\"QID4_audio4\"><source src=\"https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav\" type=\"audio/wav\" /><embed class=\"qmedia\" flashconsts=\"file=https://groups.inf.ed.ac.uk/cstr3/cvbotinh/Mushra_example/samples/MM/hvd_483.wav&amp;width=320&amp;height=20&amp;type=wav&amp;autostart=false\" height=\"20\" pluginspage=\"http://adobe.com/flashplayer/\" src=\"/WRQualtricsShared/Flash/flvplayer.swf\" type=\"application/x-shockwave-flash\" width=\"320\" wmode=\"transparent\" /></audio>\n",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "ChoiceOrder": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "Validation": {
+                    "Settings": {
+                        "ForceResponse": "ON",
+                        "ForceResponseType": "ON",
+                        "Type": "None"
+                    }
+                },
+                "GradingData": [],
+                "Language": [],
+                "NextChoiceId": 5,
+                "NextAnswerId": 3,
+                "Answers": {
+                    "1": {
+                        "Display": "Most natural",
+                        "ExclusiveAnswer": true
+                    },
+                    "2": {
+                        "Display": "Least natural",
+                        "ExclusiveAnswer": true
+                    }
+                },
+                "AnswerOrder": [
+                    1,
+                    2
+                ],
+                "ChoiceDataExportTags": false,
+                "DataVisibility": {
+                    "Private": false,
+                    "Hidden": false
+                },
+                "Randomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "All"
+                },
+                "AnswerRandomization": {
+                    "Advanced": null,
+                    "TotalRandSubset": "",
+                    "Type": "None"
+                }
+            }
+        },
+        {
+            "SurveyID": "SV_4TLSPrwNIjymdh3",
+            "Element": "RS",
+            "PrimaryAttribute": "RS_6MeAvL2aPM8PFI1",
+            "SecondaryAttribute": null,
+            "TertiaryAttribute": null,
+            "Payload": null
+        }
+    ]
+}

@@ -8,6 +8,8 @@ import os
 import sys
 # local imports
 import config
+from itertools import combinations
+
 
 # new template files can be created in Qualtrics by creating a
 # question with your specifications and exporting the survey file
@@ -41,8 +43,30 @@ def get_play_button(url, n): # player n associates play button with a specific a
     with open(play_button) as html_file:
         return Template(html_file.read()).substitute(url=url, player=n)
 
+def format_bws_urls(file):
+    with open(file, encoding="utf8") as f:
+        split = lambda x: x.strip().split(' ', 1)
+        urls = []
+        names = []
+        idx_dict = {}
+        for line in f:
+            if not line.strip():
+                continue
+            name, url = split(line)
+            if name not in idx_dict:
+                idx_dict[name] = len(urls)
+                urls.append([url])
+                names.append([name])
+            else:
+                urls[idx_dict[name]].append(url)
+                names[idx_dict[name]].append(name)
+        
+        return urls, names
+
 # makes lists of formatted urls from the filenames in the config file
 def format_urls(question_type, file_1, file_2=None, file_3=None, file_4=None):
+    if question_type == 'bws':
+        return format_bws_urls(file_1)
     with open(file_1) as f1:
         try:
             with open(file_2) as f2: # only -ab & -abc have >1 url file
@@ -54,17 +78,7 @@ def format_urls(question_type, file_1, file_2=None, file_3=None, file_4=None):
                     with open(file_3) as f3: # returns list of url trios & empty list
                         return [(gf(line1),gf(line2),gf(line3))
                                 for line1, line2, line3 in zip(f1, f2, f3)], []
-                elif question_type == 'bws':
-                    # returns list of url 4-tuples & ids for transcripts
-                    with open(file_3) as f3, open(file_4) as f4:
-                        split = lambda x: x.strip().split(' ', 1)
-                        urls = []
-                        names = []
-                        for l1, l2, l3, l4 in zip(f1, f2, f3, f4):
-                            l_names, l_urls = zip(split(l1), split(l2), split(l3), split(l4))
-                            urls.append(l_urls)
-                            names.append(l_names[0])  # should be same utt id per file
-                        return urls, names
+                
         except:
             if question_type == 'mos' or question_type == 'trs' or question_type == 'trs_video':
                 return [l for l in f1], []
@@ -110,8 +124,35 @@ def make_question(qid, urls, basis_question,question_type,
         new_q['Payload']['QuestionJS'] = new_q['Payload']['QuestionJS'].replace('play_button',f'play_button{qid}')
         new_q['Payload']['QuestionJS'] = new_q['Payload']['QuestionJS'].replace('video',f'video{qid}')
 
-    try: # call handler function for each question type
-        question_function(new_q, urls, qid)
+    try: 
+        if question_type == 'bws':
+            if config.bws_samples_per_question < len(urls):
+                    # Greedy set-cover: pick subsets of size k that cover the most yet-uncovered pairs
+                    idxs = list(range(len(urls)))
+                    all_pairs = set(combinations(idxs, 2))
+                    subsets = list(combinations(idxs, config.bws_samples_per_question))
+                    covered = set()
+                    question_list = []
+                    while covered != all_pairs and subsets:
+                        # choose subset that covers the most new pairs
+                        best = max(subsets, key=lambda s: len(set(combinations(s,2)) - covered))
+                        new_pairs = set(combinations(best,2))
+                        covered |= new_pairs
+                        sub_urls = [urls[i] for i in best]
+                        q_variant = copy.deepcopy(new_q)
+                        q_variant = question_function(q_variant, sub_urls, qid)
+                        question_list.append(q_variant)
+                        subsets.remove(best)
+                    return question_list
+            
+            elif config.bws_samples_per_question > len(urls):
+                raise ValueError(f"Not enough URLs for BWS question {qid}: \
+                                 required {config.bws_samples_per_question}, \
+                                 got {len(urls)}")
+            else:
+                question_function(new_q, urls, qid)
+        else:
+            question_function(new_q, urls, qid)
     except TypeError:
         pass
     return new_q
@@ -263,7 +304,7 @@ def main():
                      'trs_video':[config.trs_video_file],
                      'mushra':[config.mushra_files],
                      'mos':[config.mos_file],
-                     'bws': [config.bws_file1, config.bws_file2, config.bws_file3, config.bws_file4],
+                     'bws': [config.bws_file],
                      }
     # create a dictionary with key=command line arg & value= output of format_urls()
     # function's arguments are taken from argument_dict
@@ -412,7 +453,7 @@ def main():
 
             if arg == 'bws': # create embedded data for bws question
                 qid = f'QID{q_counter}'
-                for i in range(4):
+                for i in range(config.bws_samples_per_question):
                     embedded_data = {"Description": qid + f"_count{i + 1}",
                                     "Type":"Recipient",
                                     "Field": qid + f"_count{i + 1}",
@@ -422,7 +463,7 @@ def main():
                     flow['Payload']['Flow'][1]['EmbeddedData'].append(embedded_data)
 
             # make a new question and add it to the list of questions
-            questions.append(make_question(
+            curr_question = make_question(
                                 # question number (starting at 1)
                                 qid=q_counter,
                                 # set of audio urls
@@ -433,7 +474,12 @@ def main():
                                 # handler function for that question type
                                 question_function=handler_dict[arg],
                                 question_text=text  # as set above
-                                ))
+                                )
+            if type(curr_question) is list:
+                questions.extend(curr_question)
+            else:
+                questions.append(curr_question)
+
             q_counter += 1
             # increment these counters when a question of that type is created
             # except for the last question (to prevent IndexError)
